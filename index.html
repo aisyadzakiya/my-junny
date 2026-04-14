@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aisya's Life Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --soft-emerald: #d1fae5;
+            --deep-sage: #065f46;
+            --background: #f8fafc;
+        }
+        body {
+            background-color: var(--background);
+            color: #334155;
+            font-family: 'Inter', sans-serif;
+        }
+        .soft-card {
+            background: white;
+            border-radius: 24px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+            border: 1px solid #e2e8f0;
+        }
+        .pill-button {
+            border-radius: 999px;
+            transition: all 0.3s ease;
+        }
+        .pill-button:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+<body class="max-w-md mx-auto pb-24">
+
+    <header class="p-6 pt-10">
+        <div class="flex justify-between items-center">
+            <div>
+                <h1 class="text-2xl font-bold text-slate-800">Hi, Aisya! ✨</h1>
+                <p class="text-sm text-slate-500">Ready to slay your goals?</p>
+            </div>
+            <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center border-2 border-white shadow-sm">
+                <i class="fas fa-user text-emerald-600"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="px-6 mb-8">
+        <div class="bg-gradient-to-br from-emerald-500 to-teal-600 p-6 rounded-[32px] text-white shadow-lg shadow-emerald-200/50">
+            <p class="text-xs opacity-80 uppercase tracking-widest font-semibold mb-1">Weekly Savings</p>
+            <h2 class="text-3xl font-bold mb-4">Rp 1.250.000</h2>
+            <div class="flex justify-between text-xs bg-white/20 p-3 rounded-2xl backdrop-blur-sm">
+                <span>Daily Limit: <b>Rp 50k</b></span>
+                <span>Streak: <b>5 Days 🔥</b></span>
+            </div>
+        </div>
+    </div>
+
+    <section class="px-6 mb-8">
+        <div class="flex justify-between items-center mb-4">
+            <h3 class="font-bold text-slate-800">Daily To-Do</h3>
+            <span class="text-xs text-emerald-600 font-medium bg-emerald-50 px-2 py-1 rounded-lg">3 Left</span>
+        </div>
+        <div class="space-y-3">
+            <div class="soft-card p-4 flex items-center gap-4">
+                <div class="w-6 h-6 border-2 border-emerald-200 rounded-full flex items-center justify-center">
+                    <i class="fas fa-check text-[10px] text-white"></i>
+                </div>
+                <div class="flex-1">
+                    <p class="text-sm font-medium">Morning Skincare & Sunscreen</p>
+                    <p class="text-[10px] text-slate-400">08:00 AM</p>
+                </div>
+            </div>
+            <div class="soft-card p-4 flex items-center gap-4 border-l-4 border-emerald-400">
+                <div class="w-6 h-6 border-2 border-emerald-500 rounded-full flex items-center justify-center bg-emerald-500">
+                    <i class="fas fa-check text-[10px] text-white"></i>
+                </div>
+                <div class="flex-1">
+                    <p class="text-sm font-medium line-through text-slate-400">Input morning coffee expense</p>
+                    <p class="text-[10px] text-slate-300">Done</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="px-6 mb-8">
+        <h3 class="font-bold text-slate-800 mb-4">Expense Logger</h3>
+        <div class="soft-card p-5">
+            <div class="mb-4">
+                <label class="text-[10px] uppercase text-slate-400 font-bold mb-1 block">What did you buy?</label>
+                <input type="text" placeholder="e.g. Matcha Latte" class="w-full bg-slate-50 border-none rounded-xl p-3 text-sm focus:ring-2 focus:ring-emerald-200 outline-none">
+            </div>
+            <div class="grid grid-cols-2 gap-3 mb-4">
+                <div>
+                    <label class="text-[10px] uppercase text-slate-400 font-bold mb-1 block">How much?</label>
+                    <input type="number" placeholder="Rp" class="w-full bg-slate-50 border-none rounded-xl p-3 text-sm focus:ring-2 focus:ring-emerald-200 outline-none">
+                </div>
+                <div>
+                    <label class="text-[10px] uppercase text-slate-400 font-bold mb-1 block">Mood</label>
+                    <select class="w-full bg-slate-50 border-none rounded-xl p-3 text-sm focus:ring-2 focus:ring-emerald-200 outline-none">
+                        <option>Worth It ✨</option>
+                        <option>Impulsive 💸</option>
+                        <option>Essential 🏠</option>
+                    </select>
+                </div>
+            </div>
+            <button class="w-full bg-slate-800 text-white py-3 pill-button font-bold text-sm hover:bg-slate-700">
+                Log Spending
+            </button>
+        </div>
+    </section>
+
+    <nav class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-white/80 backdrop-blur-md border-t border-slate-100 p-4 px-10 flex justify-between items-center rounded-t-[32px]">
+        <i class="fas fa-house text-emerald-600 text-xl"></i>
+        <i class="fas fa-chart-pie text-slate-300 text-xl hover:text-emerald-400 cursor-pointer"></i>
+        <div class="bg-emerald-500 w-12 h-12 rounded-full flex items-center justify-center -mt-12 border-8 border-white shadow-lg shadow-emerald-200">
+            <i class="fas fa-plus text-white"></i>
+        </div>
+        <i class="fas fa-bullseye text-slate-300 text-xl hover:text-emerald-400 cursor-pointer"></i>
+        <i class="fas fa-gear text-slate-300 text-xl hover:text-emerald-400 cursor-pointer"></i>
+    </nav>
+
+</body>
+</html>
